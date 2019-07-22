@@ -1,3 +1,11 @@
+# TheShoppingCart
+
+Family-Shopping-Cart
+
+Aplicacion Web Family Shopping Cart
+
+It is a web application, where the whole family can add products in the family shopping basket, the process is very simple.
+
 ![01Home-page](https://res.cloudinary.com/luisfernandez/image/upload/v1563786196/01Home-page_oacgtt.png)
 
 ![02-Register](https://res.cloudinary.com/luisfernandez/image/upload/v1563786196/02-Register_z6knoe.png)
@@ -23,3 +31,7 @@
 ![12-Cart-saved](https://res.cloudinary.com/luisfernandez/image/upload/v1563786197/12-Cart-saved_mhsz4t.png)
 
 ![13-My-account](https://res.cloudinary.com/luisfernandez/image/upload/v1563786196/13-My-account_lsibcy.png)
+
+Version v.1.0
+
+Angular CLI: 7.3.8 - Node: 10.14.1 - FireBase Hosting - BB.DD MySQL 1.6.5 - Javascript - Fontawesome.
